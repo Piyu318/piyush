@@ -1,0 +1,6 @@
+{
+  "name": "AgriSmart",
+  "description": "Farmer First AI - Field management, weather impact advisories, crop health diagnostics, and smart agricultural assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
